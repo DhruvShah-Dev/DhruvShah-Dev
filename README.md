@@ -1,68 +1,211 @@
-# Dhruv Shah | Data Analyst
+<div align="center">
 
-I use SQL, Python, Excel, and Power BI to clean data, define reliable metrics, and turn analysis into reporting that teams can act on. My work covers operational KPIs, healthcare analytics, and financial risk analysis.
+<img src="./assets/header.svg" alt="Dhruv Shah, Data Analyst" width="100%" />
 
-**M.S. Computer Science, Binghamton University (Dec 2026) · New York, USA · Open to relocation**
+<img src="./assets/typing.svg" alt="Turning messy data into decisions people can trust" />
 
-[Resume](./Data_Analyst_Resume_Dhruv_Shah.pdf) · [LinkedIn](https://www.linkedin.com/in/dhruvshah-ai/) · [Email](mailto:shah.dhruv.data@gmail.com) · (570) 485-7415
+<br/>
 
-**Open to:** Data Analyst, Reporting Analyst, and Business Intelligence Analyst roles.
+[![Portfolio](https://img.shields.io/badge/Portfolio-dhruv--shah.me-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dhruv-shah.me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-dhruvshah--ai-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruvshah-ai/)
+[![Email](https://img.shields.io/badge/Email-shah.dhruv.data@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shah.dhruv.data@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-PDF-2dd4bf?style=for-the-badge&logo=readthedocs&logoColor=white)](./Data_Analyst_Resume_Dhruv_Shah.pdf)
 
-## At a glance
+![Status](https://img.shields.io/badge/status-open_to_work-2ea043?style=flat-square)
+![Roles](https://img.shields.io/badge/roles-Data_Analyst_%C2%B7_BI_Analyst_%C2%B7_Reporting_Analyst-58a6ff?style=flat-square)
+![Location](https://img.shields.io/badge/based_in-New_York-a78bfa?style=flat-square)
+![Relocation](https://img.shields.io/badge/relocation-open-f5b942?style=flat-square)
 
-- 2+ years of analyst experience across operations, research, and public-health data
-- Saved about **$5,000** by automating production and inventory reporting with SQL and Python (R&P Consultants)
-- Cut research analysis time by **60%** with Python cleaning, validation, and reporting workflows (Binghamton University)
-- Reduced manual processing by **30%** on multi-sheet WHO health datasets (Global Health Impact Project)
-- Microsoft Certified: **Fabric Analytics Engineer Associate** and **SQL AI Developer Associate** (Aug 2026)
+</div>
 
-## Skills
+<br/>
+
+> [!NOTE]
+> **M.S. Computer Science at Binghamton University (Dec 2026)** with 2+ years of SQL, Python and Power BI reporting across manufacturing, healthcare and research. I define the metric, build the pipeline, and **reconcile every number back to the source** before it reaches a dashboard.
+
+## ⚡ Results at a glance
+
+<div align="center">
+
+| 🏭 | 🧪 | ⏱️ | 🏥 | 🏅 |
+| :---: | :---: | :---: | :---: | :---: |
+| **~$5K / yr**<br/>buying and selling decisions supported | **60%**<br/>less research analysis time | **4+ hrs / wk**<br/>saved by automating reports | **30%**<br/>less manual WHO data processing | **2× Microsoft**<br/>Fabric Analytics Engineer, SQL AI Developer |
+
+</div>
+
+## 🚀 Featured projects
+
+Every project is end to end: raw public data, a modeled and tested warehouse, reconciled KPIs, then a dashboard a non-technical reader can use. Click a card to open the repo.
+
+<div align="center">
+<table>
+<tr>
+<td><a href="https://github.com/DhruvShah-Dev/healthcare-payment-dispute-analytics"><img src="./assets/card-disputes.svg" alt="Healthcare Payment Disputes Analytics" width="480"/></a></td>
+<td><a href="https://dhruvshah-dev.github.io/nyc-holiday-demand/"><img src="./assets/card-holiday.svg" alt="NYC Holiday Transit Demand Forecasting" width="480"/></a></td>
+</tr>
+<tr>
+<td><a href="https://dhruvshah-dev.github.io/mta-transitpulse/"><img src="./assets/card-transitpulse.svg" alt="MTA TransitPulse" width="480"/></a></td>
+<td><a href="https://github.com/DhruvShah-Dev/olist-delivery-intelligence"><img src="./assets/card-olist.svg" alt="Olist Delivery Intelligence" width="480"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/DhruvShah-Dev/cms-hospital-readmissions-analysis"><img src="./assets/card-cms.svg" alt="CMS Hospital Readmissions Analysis" width="480"/></a></td>
+<td><a href="https://github.com/DhruvShah-Dev/us-banking-risk-analysis"><img src="./assets/card-banking.svg" alt="U.S. Banking Risk Analysis" width="480"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/DhruvShah-Dev/ab-testing-learning"><img src="./assets/card-abtesting.svg" alt="A/B Testing learning project" width="480"/></a></td>
+<td><a href="https://www.f1insightx.live/"><img src="./assets/card-f1.svg" alt="F1 InsightX" width="480"/></a></td>
+</tr>
+</table>
+
+**Live dashboards:** [NYC Holiday Demand](https://dhruvshah-dev.github.io/nyc-holiday-demand/) · [MTA TransitPulse](https://dhruvshah-dev.github.io/mta-transitpulse/) · [F1 InsightX](https://www.f1insightx.live/)
+</div>
+
+<details>
+<summary><b>🔎 More projects (click to expand)</b></summary>
+<br/>
+
+| Project | What it does | Stack |
+| :-- | :-- | :-- |
+| [Municipal Payroll Comparison](https://github.com/DhruvShah-Dev/municipal-payroll-comparison) | Reproducible NYC, Chicago and San Francisco payroll and overtime comparison from official open data | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) ![SQL](https://img.shields.io/badge/-SQL-e38c00?style=flat-square) |
+| [Billing Analyst: Online Retail](https://github.com/DhruvShah-Dev/billing-analyst-online-retail) | End-to-end billing operations analysis on the UCI Online Retail II dataset | ![DuckDB](https://img.shields.io/badge/-DuckDB-FFF000?logo=duckdb&logoColor=black&style=flat-square) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
+| [Measles Immunization Atlas](https://github.com/DhruvShah-Dev/measles-immunization-atlas) | Country screening, interactive maps and reproducible WHO data retrieval | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) ![Geospatial](https://img.shields.io/badge/-Geospatial-2dd4bf?style=flat-square) |
+| [Advertising Targeting and Audience Response](https://github.com/DhruvShah-Dev/advertising-targeting-audience-response) | Source-backed Streamlit analysis with real Snap and UCI datasets | ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) |
+| [Portfolio Analysis](https://github.com/DhruvShah-Dev/portfolio-analysis) | U.S. industry portfolios with risk, factor, cost and macro checks | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
+| [Historical Trading Strategy Research](https://github.com/DhruvShah-Dev/historical-trading-strategy-research) | Backtests for U.S. stocks and ETFs plus a five-session direction model | ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat-square) |
+| [Doc AI](https://github.com/DhruvShah-Dev/doc-ai) | Local document Q&A over PDF, DOCX and TXT with FastAPI, FAISS and Phi-2 | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white&style=flat-square) ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=flat-square) |
+| [AVAR](https://github.com/DhruvShah-Dev/avar) | SoccerNet computer vision: player detection, tactical views, foul-candidate research | ![YOLO](https://img.shields.io/badge/-YOLO-111F68?style=flat-square) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
+
+</details>
+
+## 🧰 Toolbox
+
+<div align="center">
+
+![SQL](https://img.shields.io/badge/SQL-CTEs_%C2%B7_Window_Functions-e38c00?style=for-the-badge&logo=databricks&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+![Power BI](https://img.shields.io/badge/Power_BI-DAX_%C2%B7_Power_Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+</div>
+
+<details>
+<summary><b>📚 Full skills breakdown</b></summary>
+<br/>
 
 | Area | Tools and methods |
-| --- | --- |
-| SQL and programming | SQL (joins, CTEs, window functions), Python, pandas, SciPy, PostgreSQL, MySQL, DuckDB |
-| BI and visualization | Power BI, DAX, Tableau, Looker, Microsoft Fabric, Streamlit, Plotly |
-| Excel and reporting | Excel formulas, Power Query, KPI reporting, dashboards, automation |
-| Data quality | Profiling, cleaning, validation, reconciliation, ETL |
-| Analytics | Statistical testing, benchmarking, trend analysis, KPI monitoring |
+| :-- | :-- |
+| **SQL and databases** | Joins, CTEs, window functions, PostgreSQL, MySQL, DuckDB, SQLite, Microsoft Fabric |
+| **Programming** | Python (pandas, NumPy, SciPy, Plotly), Streamlit, Git and GitHub, GitHub Actions |
+| **BI and visualization** | Power BI (DAX, Power Query), Tableau, Excel (pivot tables, XLOOKUP) |
+| **Analytics and statistics** | EDA, hypothesis testing, A/B testing, forecasting, statistical analysis |
+| **Reporting** | KPI reporting, ad hoc reporting, reporting automation, dashboard development |
+| **Data management** | ETL pipelines, data modeling, cleaning, validation, quality assurance, reconciliation |
 
-## How I work with AI
+</details>
 
-I use AI coding agents, mainly **Claude Code** and **Codex**, as part of my daily workflow.
+## 🔁 How I work
 
-- Draft and refactor SQL and Python faster, then review every query and result myself.
-- Generate validation checks and tests, such as reconciling KPIs against source data in DuckDB.
-- Document projects, assumptions, and metric definitions so the work is easy to reproduce.
-- I define the business question and the metrics, and I verify the outputs. The agent speeds up the work and does not replace the judgment.
+```mermaid
+flowchart LR
+    A([Business question]) --> B[Define metrics<br/>and grain]
+    B --> C[Ingest and model<br/>SQL + DuckDB / PostgreSQL]
+    C --> D{Reconcile to<br/>the source?}
+    D -- no --> C
+    D -- yes --> E[Dashboard and<br/>case study]
+    E --> F([Decision])
+    style A fill:#0d1117,stroke:#58a6ff,color:#e6edf3
+    style F fill:#0d1117,stroke:#2dd4bf,color:#e6edf3
+    style D fill:#161b22,stroke:#f5b942,color:#e6edf3
+    style B fill:#161b22,stroke:#30363d,color:#e6edf3
+    style C fill:#161b22,stroke:#30363d,color:#e6edf3
+    style E fill:#161b22,stroke:#30363d,color:#e6edf3
+```
 
-## Selected projects
+> [!TIP]
+> **AI-assisted, human-verified.** I use **Claude Code** and **Codex** to draft SQL and Python, generate tests and write documentation. I own the business question and the metric definitions, and I check every output against source data, for example reconciling KPIs in DuckDB. The agent speeds me up and does not replace the judgment.
 
-### [U.S. Banking Risk Analysis](https://github.com/DhruvShah-Dev/us-banking-risk-analysis)
+## 💼 Experience
 
-Built a reproducible FDIC and FRED pipeline to examine bank profitability, credit risk, funding pressure, and capital strength. Peer-relative risk scoring supports benchmarking and risk watchlists, delivered through an Excel workbook, a Power BI dashboard with DAX measures, and a Streamlit app. **Tools:** SQL, Python, DuckDB, Excel, Power BI, Streamlit.
+<details open>
+<summary><b>Research Assistant (Data Analyst)</b> · Binghamton University · <i>Sep 2025 – Jan 2026</i></summary>
 
-<a href="https://github.com/DhruvShah-Dev/us-banking-risk-analysis"><img src="./assets/banking-risk-performance.png" alt="Scatterplot grouping U.S. banks by peer-relative risk and performance scores" width="720" /></a>
+- Cut research analysis time by **60%** by automating collection, cleaning, validation and reporting in Python.
+- Built a resumable ETL pipeline (PRAW, Playwright, pandas) for moderator profiles, posts and comments.
+- Designed explainable bot-likelihood scoring (BotRank match, Jaccard comment similarity); labeled moderators into 4 risk tiers and cross-checked against a **1,923-bot** reference list.
+- Shipped an 8-page Streamlit app, Tableau dashboards and 12 guides.
 
-### [CMS Hospital Readmissions Analysis](https://github.com/DhruvShah-Dev/cms-hospital-readmissions-analysis)
+</details>
 
-Analyzed **11,720 hospital-condition records**. Reusable SQL views, statistical comparisons, and volume-aware opportunity scores help prioritize where readmission improvement matters most, with a Tableau dashboard comparing hospital, condition, ownership, and geography. **Tools:** SQL, Python, SciPy, Excel, Tableau, Streamlit.
+<details>
+<summary><b>Data Engineering Intern</b> · Global Health Impact Project, Binghamton University · <i>May – Aug 2025</i></summary>
 
-<a href="https://github.com/DhruvShah-Dev/cms-hospital-readmissions-analysis"><img src="./assets/cms-condition-opportunity.png" alt="Estimated excess readmissions by condition, with heart failure and pneumonia highest" width="720" /></a>
+- Reduced manual data processing by **30%** with Python ETL pipelines for multi-sheet WHO health datasets.
+- Reproduced drug-level impact scores by backtracking Excel model formulas and reconciling totals to the source model.
+- Audited HIV 2015 and 2017 entity maps, fixed mismatched values, reworked TB automation, validated malaria and trachoma outputs.
 
-### [Olist Delivery Intelligence](https://github.com/DhruvShah-Dev/olist-delivery-intelligence)
+</details>
 
-Analyzed **94,702 orders** and measured a **6.87% late-delivery rate**. Validated the KPIs with DuckDB and examined when delays occurred, where they concentrated, and how they related to customer reviews, with a Looker dashboard for regional trends. **Tools:** Python, DuckDB, SQL, Looker.
+<details>
+<summary><b>Data Analyst</b> · R&P Consultants (laser-cutting and machine manufacturing) · <i>Apr 2022 – Apr 2024</i></summary>
 
-<a href="https://github.com/DhruvShah-Dev/olist-delivery-intelligence"><img src="./assets/olist-monthly-late-rate.png" alt="Monthly late-delivery counts and rates in the historical Olist dataset, highlighting November 2017 and February–March 2018" width="720" /></a>
+- Saved **4+ hrs/week** by automating reporting in Python and MySQL.
+- Built Power BI dashboards on machine utilization, output and stock, presented weekly to the founder to guide scheduling.
+- Improved KPI accuracy by reconciling 3+ sources: floor logs, inventory sheets and machine reports.
+- Weekly and ad hoc reports on hundreds of SKUs, supporting buying and selling decisions worth about **$5K/year**.
 
-**More projects:** [MTA TransitPulse](https://github.com/DhruvShah-Dev/mta-transitpulse) (subway reliability and passenger impact) · [NYC HolidayPulse](https://github.com/DhruvShah-Dev/nyc-holidaypulse) (transportation demand forecasting) · [Municipal Payroll Comparison](https://github.com/DhruvShah-Dev/municipal-payroll-comparison) (NYC, Chicago, San Francisco) · [Billing Analyst: Online Retail](https://github.com/DhruvShah-Dev/billing-analyst-online-retail) · [Measles Immunization Atlas](https://github.com/DhruvShah-Dev/measles-immunization-atlas)
+</details>
 
-## Experience
+## 🎓 Education and certifications
 
-- **Research Assistant, Data Analyst** · Binghamton University · Sep 2025 – Jan 2026. Python workflows for Reddit moderator data and configurable scoring rules.
-- **Data Engineering Intern** · Global Health Impact Project · May – Aug 2025. Python pipelines for WHO datasets on HIV, tuberculosis, and neglected tropical diseases.
-- **Data Analyst** · R&P Consultants · Apr 2023 – Apr 2024. MySQL and Excel reporting, KPI dashboards, and record reconciliation (previously Data Analyst Intern, Apr 2022 – Apr 2023).
+- 🎓 **M.S. Computer Science**, Binghamton University (SUNY), expected Dec 2026
+- 🎓 **B.S. Computer Science (AI/ML)**, Dr. D. Y. Patil International University, May 2023
+- 🏅 **Microsoft Certified: Fabric Analytics Engineer Associate** (Aug 2026)
+- 🏅 **Microsoft Certified: SQL AI Developer Associate** (Aug 2026)
 
-## Open source
+## 📊 GitHub, live
 
-Built [F1 InsightX](https://github.com/DhruvShah-Dev/f1-insightx), an interactive race analytics app, and contributed merged pull requests to [Tabularis](https://github.com/TabularisDB/tabularis/pulls?q=is%3Apr+author%3ADhruvShah-Dev+is%3Amerged) and the [DuckDB documentation](https://github.com/duckdb/duckdb-web/pulls?q=is%3Apr+author%3ADhruvShah-Dev+is%3Amerged).
+<div align="center">
+
+<img src="./assets/stats.svg" alt="GitHub activity stats" width="48%" /> <img src="./assets/languages.svg" alt="Top languages" width="48%" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DhruvShah-Dev/DhruvShah-Dev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DhruvShah-Dev/DhruvShah-Dev/output/github-snake.svg" />
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/DhruvShah-Dev/DhruvShah-Dev/output/github-snake.svg" />
+</picture>
+
+</div>
+
+## 🌐 Open source
+
+Contributed merged pull requests to [Tabularis](https://github.com/TabularisDB/tabularis/pulls?q=is%3Apr+author%3ADhruvShah-Dev+is%3Amerged) and the [DuckDB documentation](https://github.com/duckdb/duckdb-web/pulls?q=is%3Apr+author%3ADhruvShah-Dev+is%3Amerged).
+
+<br/>
+
+<div align="center">
+
+**Looking for an analyst who validates before they publish? [Let's talk →](mailto:shah.dhruv.data@gmail.com)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:58a6ff,100:a78bfa&height=110&section=footer" width="100%" alt="" />
+
+</div>
