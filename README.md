@@ -45,10 +45,10 @@ Every project is end to end: raw public data, a modeled and tested warehouse, re
 </tr>
 <tr>
 <td><a href="https://dhruvshah-dev.github.io/mta-transitpulse/"><img src="./assets/card-transitpulse.svg" alt="MTA TransitPulse" width="480"/></a></td>
-<td><a href="https://github.com/DhruvShah-Dev/olist-delivery-intelligence"><img src="./assets/card-olist.svg" alt="Olist Delivery Intelligence" width="480"/></a></td>
+<td><a href="https://github.com/DhruvShah-Dev/olist-crm-erp-analytics/tree/main/lenses/delivery"><img src="./assets/card-olist.svg" alt="Olist Delivery Intelligence" width="480"/></a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/DhruvShah-Dev/cms-hospital-readmissions-analysis"><img src="./assets/card-cms.svg" alt="CMS Hospital Readmissions Analysis" width="480"/></a></td>
+<td><a href="https://github.com/DhruvShah-Dev/healthcare-payment-dispute-analytics/tree/main/lenses/readmissions"><img src="./assets/card-cms.svg" alt="CMS Hospital Readmissions Analysis" width="480"/></a></td>
 <td><a href="https://github.com/DhruvShah-Dev/us-banking-risk-analysis"><img src="./assets/card-banking.svg" alt="U.S. Banking Risk Analysis" width="480"/></a></td>
 </tr>
 <tr>
@@ -70,8 +70,8 @@ Every project is end to end: raw public data, a modeled and tested warehouse, re
 | [Billing Analyst: Online Retail](https://github.com/DhruvShah-Dev/billing-analyst-online-retail) | End-to-end billing operations analysis on the UCI Online Retail II dataset | ![DuckDB](https://img.shields.io/badge/-DuckDB-FFF000?logo=duckdb&logoColor=black&style=flat-square) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
 | [Measles Immunization Atlas](https://github.com/DhruvShah-Dev/measles-immunization-atlas) | Country screening, interactive maps and reproducible WHO data retrieval | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) ![Geospatial](https://img.shields.io/badge/-Geospatial-2dd4bf?style=flat-square) |
 | [Advertising Targeting and Audience Response](https://github.com/DhruvShah-Dev/advertising-targeting-audience-response) | Source-backed Streamlit analysis with real Snap and UCI datasets | ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) |
-| [Portfolio Analysis](https://github.com/DhruvShah-Dev/portfolio-analysis) | U.S. industry portfolios with risk, factor, cost and macro checks | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
-| [Historical Trading Strategy Research](https://github.com/DhruvShah-Dev/historical-trading-strategy-research) | Backtests for U.S. stocks and ETFs plus a five-session direction model | ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat-square) |
+| [Portfolio Analysis](https://github.com/DhruvShah-Dev/portfolio-analyzer/tree/main/research) | U.S. industry portfolios with risk, factor, cost and macro checks | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
+| [Historical Trading Strategy Research](https://github.com/DhruvShah-Dev/portfolio-analyzer/tree/main/trading-research) | Backtests for U.S. stocks and ETFs plus a five-session direction model | ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat-square) |
 | [Doc AI](https://github.com/DhruvShah-Dev/doc-ai) | Local document Q&A over PDF, DOCX and TXT with FastAPI, FAISS and Phi-2 | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white&style=flat-square) ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=flat-square) |
 | [AVAR](https://github.com/DhruvShah-Dev/avar) | SoccerNet computer vision: player detection, tactical views, foul-candidate research | ![YOLO](https://img.shields.io/badge/-YOLO-111F68?style=flat-square) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
 
