@@ -97,6 +97,18 @@ def typing():
 
 # ---------------------------------------------------------------- project cards
 CARDS = [
+    ("card-iowa", "Iowa Spirits Reorder Analytics", "9.96M", "store purchase records", AMBER,
+     ["Ranked call list for 52 independent brands", "2,623 overdue accounts, $2.7M in prior-year sales", "Warning points tested on a later year of data"],
+     ["Python", "DuckDB", "Power BI", "Excel"]),
+    ("card-plausibly", "Plausibly Wrong", "11.7% \u2192 0.6%", "wrong numbers shown, small model", TEAL,
+     ["Tests checks on an AI analyst's SQL mistakes", "Metric definitions did more than the checks", "60 hidden questions on 5.7M CMS dispute records"],
+     ["SQL", "Python", "DuckDB", "Claude"]),
+    ("card-asof", "AsOf: Versioned Document Q&A", "78%", "correct vs 34% for standard RAG", PURPLE,
+     ["Finds the policy or law version in force on a date", "Scored on 463 held-out UK law questions", "Runs locally and quotes the exact clause"],
+     ["Python", "LangGraph", "ModernBERT", "SQLite"]),
+    ("card-screening", "Screening Order Monitor", "80%", "anomalies caught and labeled right", BLUE,
+     ["Claude agent, against 60% for fixed rules", "Tells business changes from data problems", "Simulated weekly orders, 40 planted anomalies"],
+     ["SQL", "Python", "Claude", "Streamlit"]),
     ("card-disputes", "Healthcare Payment Disputes", "4.7M", "federal IDR disputes modeled", PINK,
      ["Providers won 85.76% of payment decisions", "$763.59 median offer gap across 1.7M records", "SQL totals reconciled to CMS, 41-record gap flagged"],
      ["Python", "SQL", "DuckDB", "Power BI"]),

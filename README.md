@@ -35,29 +35,29 @@
 
 ## 🚀 Featured projects
 
-Every project is end to end: raw public data, a modeled and tested warehouse, reconciled KPIs, then a dashboard a non-technical reader can use. Click a card to open the repo.
+Real business questions, answered with tested data and results a non-technical reader can use. Recent work also measures how far AI analysts can be trusted. Click a card to open the project.
 
 <div align="center">
 <table>
 <tr>
+<td><a href="https://dhruvshah-dev.github.io/iowa-spirits-reorder-analytics/"><img src="./assets/card-iowa.svg" alt="Iowa Spirits Reorder Analytics" width="480"/></a></td>
 <td><a href="https://github.com/DhruvShah-Dev/healthcare-payment-dispute-analytics"><img src="./assets/card-disputes.svg" alt="Healthcare Payment Disputes Analytics" width="480"/></a></td>
+</tr>
+<tr>
+<td><a href="https://dhruvshah-dev.github.io/plausibly-wrong/"><img src="./assets/card-plausibly.svg" alt="Plausibly Wrong: testing checks for AI data analysts" width="480"/></a></td>
+<td><a href="https://github.com/DhruvShah-Dev/asof"><img src="./assets/card-asof.svg" alt="AsOf: versioned document Q&amp;A" width="480"/></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/DhruvShah-Dev/screening-order-monitor"><img src="./assets/card-screening.svg" alt="Screening Order Monitor" width="480"/></a></td>
 <td><a href="https://dhruvshah-dev.github.io/nyc-holiday-demand/"><img src="./assets/card-holiday.svg" alt="NYC Holiday Transit Demand Forecasting" width="480"/></a></td>
 </tr>
 <tr>
 <td><a href="https://dhruvshah-dev.github.io/mta-transitpulse/"><img src="./assets/card-transitpulse.svg" alt="MTA TransitPulse" width="480"/></a></td>
-<td><a href="https://github.com/DhruvShah-Dev/olist-crm-erp-analytics/tree/main/lenses/delivery"><img src="./assets/card-olist.svg" alt="Olist Delivery Intelligence" width="480"/></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/DhruvShah-Dev/healthcare-payment-dispute-analytics/tree/main/lenses/readmissions"><img src="./assets/card-cms.svg" alt="CMS Hospital Readmissions Analysis" width="480"/></a></td>
 <td><a href="https://github.com/DhruvShah-Dev/us-banking-risk-analysis"><img src="./assets/card-banking.svg" alt="U.S. Banking Risk Analysis" width="480"/></a></td>
-</tr>
-<tr>
-<td><a href="https://github.com/DhruvShah-Dev/ab-testing-learning"><img src="./assets/card-abtesting.svg" alt="A/B Testing learning project" width="480"/></a></td>
-<td><a href="https://www.f1insightx.live/"><img src="./assets/card-f1.svg" alt="F1 InsightX" width="480"/></a></td>
 </tr>
 </table>
 
-**Live dashboards:** [NYC Holiday Demand](https://dhruvshah-dev.github.io/nyc-holiday-demand/) · [MTA TransitPulse](https://dhruvshah-dev.github.io/mta-transitpulse/) · [F1 InsightX](https://www.f1insightx.live/)
+**Live pages:** [Iowa Spirits Reorder](https://dhruvshah-dev.github.io/iowa-spirits-reorder-analytics/) · [Plausibly Wrong](https://dhruvshah-dev.github.io/plausibly-wrong/) · [Shield Forecast](https://dhruvshah-dev.github.io/shield-volume-forecast/) · [NYC Holiday Demand](https://dhruvshah-dev.github.io/nyc-holiday-demand/) · [MTA TransitPulse](https://dhruvshah-dev.github.io/mta-transitpulse/) · [F1 InsightX](https://www.f1insightx.live/)
 </div>
 
 <details>
@@ -66,12 +66,16 @@ Every project is end to end: raw public data, a modeled and tested warehouse, re
 
 | Project | What it does | Stack |
 | :-- | :-- | :-- |
+| [Shield Volume Forecast](https://github.com/DhruvShah-Dev/shield-volume-forecast) | Low, base and high forecasts for Guardant Shield test volume, scored against guidance and actuals | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
+| [Portfolio Toolkit (US)](https://github.com/DhruvShah-Dev/portfolio-analyzer) | S&P 500 risk, forecasts, 13F holdings and insider trades, plus [industry portfolio](https://github.com/DhruvShah-Dev/portfolio-analyzer/tree/main/research) and [trading strategy](https://github.com/DhruvShah-Dev/portfolio-analyzer/tree/main/trading-research) research | ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![LightGBM](https://img.shields.io/badge/-LightGBM-02569B?style=flat-square) |
+| [India Portfolio Analyzer](https://github.com/DhruvShah-Dev/india-portfolio-analyzer) | NIFTY 500 risk, forecast ranges, optimization and walk-forward backtests after costs | ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![LightGBM](https://img.shields.io/badge/-LightGBM-02569B?style=flat-square) |
+| [CMS Hospital Readmissions](https://github.com/DhruvShah-Dev/healthcare-payment-dispute-analytics/tree/main/lenses/readmissions) | 11,720 hospital-condition records with volume-aware opportunity scores | ![SQL](https://img.shields.io/badge/-SQL-e38c00?style=flat-square) ![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat-square) |
+| [A/B Testing, From First Principles](https://github.com/DhruvShah-Dev/ab-testing-learning) | Power, sample ratio mismatch, peeking and bootstrap, applied to a real mobile game experiment | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?logo=jupyter&logoColor=white&style=flat-square) |
+| [F1 InsightX](https://github.com/DhruvShah-Dev/f1-insightx) | Formula 1 predictions, telemetry and driver comparisons, live at [f1insightx.live](https://www.f1insightx.live/) | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=flat-square) |
 | [Municipal Payroll Comparison](https://github.com/DhruvShah-Dev/municipal-payroll-comparison) | Reproducible NYC, Chicago and San Francisco payroll and overtime comparison from official open data | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) ![SQL](https://img.shields.io/badge/-SQL-e38c00?style=flat-square) |
 | [Billing Analyst: Online Retail](https://github.com/DhruvShah-Dev/billing-analyst-online-retail) | End-to-end billing operations analysis on the UCI Online Retail II dataset | ![DuckDB](https://img.shields.io/badge/-DuckDB-FFF000?logo=duckdb&logoColor=black&style=flat-square) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
 | [Measles Immunization Atlas](https://github.com/DhruvShah-Dev/measles-immunization-atlas) | Country screening, interactive maps and reproducible WHO data retrieval | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) ![Geospatial](https://img.shields.io/badge/-Geospatial-2dd4bf?style=flat-square) |
 | [Advertising Targeting and Audience Response](https://github.com/DhruvShah-Dev/advertising-targeting-audience-response) | Source-backed Streamlit analysis with real Snap and UCI datasets | ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) |
-| [Portfolio Analysis](https://github.com/DhruvShah-Dev/portfolio-analyzer/tree/main/research) | U.S. industry portfolios with risk, factor, cost and macro checks | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
-| [Historical Trading Strategy Research](https://github.com/DhruvShah-Dev/portfolio-analyzer/tree/main/trading-research) | Backtests for U.S. stocks and ETFs plus a five-session direction model | ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikitlearn&logoColor=white&style=flat-square) |
 | [Doc AI](https://github.com/DhruvShah-Dev/doc-ai) | Local document Q&A over PDF, DOCX and TXT with FastAPI, FAISS and Phi-2 | ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white&style=flat-square) ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black&style=flat-square) |
 | [AVAR](https://github.com/DhruvShah-Dev/avar) | SoccerNet computer vision: player detection, tactical views, foul-candidate research | ![YOLO](https://img.shields.io/badge/-YOLO-111F68?style=flat-square) ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) |
 
