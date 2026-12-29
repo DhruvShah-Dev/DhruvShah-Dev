@@ -9,7 +9,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-dhruv--shah.me-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dhruv-shah.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dhruvshah--ai-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruvshah-ai/)
 [![Email](https://img.shields.io/badge/Email-shah.dhruv.data@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shah.dhruv.data@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-PDF-2dd4bf?style=for-the-badge&logo=readthedocs&logoColor=white)](./Data_Analyst_Resume_Dhruv_Shah.pdf)
 
 ![Status](https://img.shields.io/badge/status-open_to_work-2ea043?style=flat-square)
 ![Roles](https://img.shields.io/badge/roles-Data_Analyst_%C2%B7_BI_Analyst_%C2%B7_Reporting_Analyst-58a6ff?style=flat-square)
